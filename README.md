@@ -1,2 +1,2 @@
 # prosperity_enantiopair_ML
-Machine learning code associated with prediction of ClAc enantiopair promiscuity and stereoselectivity, as well as ClAc fragment promiscuity  
+This Github repo contains the machine learning code used to predict ClAc enantiopair promiscuity and stereoselectivity, as well as ClAc fragment promiscuity associated with the publication: XYZ
