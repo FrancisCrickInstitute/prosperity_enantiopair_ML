@@ -1,4 +1,4 @@
-**Python-modelling**
+# Python-modelling
 
 _Description of ML models contained in this folder_:
   - The notebook implements four distinct models:
@@ -13,7 +13,12 @@ _Description of ML models contained in this folder_:
           (ii) 25 independent resampling’s of the test set split. The entire training and evaluation procedure was repeated to ensure robustness to dataset partitioning. Performance metrics were averaged across these runs.
       - Shapley value scores and corresponding beeswarm plots are generated for each model for the single, common train/test split models
 
-To use: Jupyter notebooks, the Excel input files should be in a /data directory one directory up from the scripts.
+### Setup and usage
+
+To install the required python libraries run:
+``` pip install -r requirements.txt ```
+
+To use Jupyter notebooks, the Excel input files should be in a /data directory one directory up from the scripts.
 
 Excel files containing the ClAc enantiopair molecular descriptor input features and labels used for modelling are availble in the /data folder:
   - input features for FRAGMENT promiscuity modelling: '1st_2nd Gen ClAc enantiopairs - features v4.xlsx'
