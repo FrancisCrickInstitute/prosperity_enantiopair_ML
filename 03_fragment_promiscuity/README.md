@@ -16,5 +16,5 @@ _Description of ML models contained in this folder_:
 To use: Jupyter notebooks, the Excel input files should be in a /data directory one directory up from the scripts.
 
 Excel files containing the ClAc enantiopair molecular descriptor input features and labels used for modelling are availble in the /data folder:
-  - input features for ENANTIOPAIR promiscuity modelling: '1st_2nd Gen ClAc enantiopairs - features v3.xlsx'
-  - data labels for ENANTIOPAIR promiscuity modelling: '1st_2nd Gen ClAc enantiopairs - to predict v2.xlsx'
+  - input features for FRAGMENT promiscuity modelling: '1st_2nd Gen ClAc enantiopairs - features v4.xlsx'
+  - data labels for FRAGMENT promiscuity modelling: 'general_promiscuity_input.xlsx'
