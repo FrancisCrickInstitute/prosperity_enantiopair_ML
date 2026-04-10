@@ -1,4 +1,4 @@
-**Python-modelling**
+# Python-modelling
 
 _Description of ML models contained in this folder_:
   - Each notebook implements four distinct models:
@@ -19,7 +19,12 @@ _Description of ML models contained in this folder_:
           (ii) 2nd generation library data alone
           (iii) combined 1st and 2nd generation data - _combined model_
 
-To use: Jupyter notebooks, the Excel input files should be in a /data directory one directory up from the scripts.
+### Setup and usage
+
+To install the required python libraries run:
+``` pip install -r requirements.txt ```
+
+To use Jupyter notebooks, the Excel input files should be in a /data directory one directory up from the scripts.
 
 Excel files containing the ClAc enantiopair molecular descriptor input features and labels used for modelling are availble in the /data folder:
   - input features for ENANTIOPAIR promiscuity modelling: '1st_2nd Gen ClAc enantiopairs - features v3.xlsx'
