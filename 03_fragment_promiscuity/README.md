@@ -7,7 +7,7 @@ _Description of ML models contained in this folder_:
       (iii) random forest
       (iv) tabular prior-data fitted network (TabPFN).
   - Notebook 1) fragment_prom_modelling.ipynb:
-      - Prediction of ClAc fragment promiscuity for combined data from 1st and 2nd generation data across multiple concentrations.
+      - Prediction of ClAc fragment promiscuity for combined data from 1st and 2nd generation libraries across multiple concentrations.
       - Notebook contains modelling performed using either
           (i) a single, common train/test split, or
           (ii) 25 independent resampling’s of the test set split. The entire training and evaluation procedure was repeated to ensure robustness to dataset partitioning. Performance metrics were averaged across these runs.
