@@ -23,3 +23,8 @@ Available models:
 Supported categorical variables:
   - Amide_SMARTS_fine
   - Amide_SMARTS_coarse
+
+### Input data
+
+Excel file containing the molecular descriptors for lierature ClAc fragments used as input features promiscuity prediction are availble in the /data folder:
+  - input features for FRAGMENT promiscuity prediction: 'data_lit_extrapolation.xlsx'
