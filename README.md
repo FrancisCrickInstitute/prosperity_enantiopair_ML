@@ -15,7 +15,7 @@ Supervised ML models were trained on proteome-wide binding data for sets of enan
 - 02_enantiopair_stereoselectivity: Models for prediction of ClAc ENANTIOPAIR stereoselectivity
 - 03_fragment_promiscuity: Models for prediction of ClAc FRAGMENT promiscuity
 - 04_fragment_promiscuity_extrapolation: Using random forest ClAc FRAGMENT promiscuity model for prospective prediction of ClAc FRAGMENT promiscuity
-- data: All files containing input features and data labels ML models in above folders
+- data: All files containing input features and data labels used in above folders
 
 ## Models
 
@@ -24,5 +24,3 @@ The regression ML models used in these scripts included:
 - multi-variate linear regression (MVLR) with ridge regularization
 - Random Forest
 - TabPFN (tabular prior-data fitted network)
-
-To avoid overfitting on our small datasets, 'simple' regression ML models were implemented, pulling input features from a targeted set of 29 molecular features describing the physiochemical properties, 3-dimensionality, and intrinsic ClAc reactivity of the enantiopairs/fragments.
