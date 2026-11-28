@@ -26,5 +26,5 @@ Supported categorical variables:
 
 ### Input data
 
-Excel file containing the evaluation data (molecular descriptors for lierature ClAc fragments) used to predict promiscuity are availble in the /data folder:
+Excel file containing the evaluation data (molecular descriptors for literature ClAc fragments) used to predict promiscuity are availble in the /data folder:
   - input features for FRAGMENT promiscuity prediction: 'data_lit_extrapolation.xlsx'
