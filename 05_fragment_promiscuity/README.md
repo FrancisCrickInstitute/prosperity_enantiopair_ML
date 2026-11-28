@@ -3,15 +3,16 @@
 _Description of ML models contained in this folder_:
   - The notebook implements four distinct models:
       (i) multi-variate linear regression (MVLR) with lasso regularization
-      (ii) multi-variate linear regression (MVLR) with ridge regularization
+      (ii) MVLR with ridge regularization
       (iii) random forest
       (iv) tabular prior-data fitted network (TabPFN).
-  - Notebook 1) fragment_prom_modelling.ipynb:
+  - 1) fragment_prom_modelling
       - Prediction of ClAc fragment promiscuity for combined data from 1st and 2nd generation libraries across multiple concentrations.
       - Notebook contains modelling performed using either
           (i) a single, common train/test split, or
           (ii) 25 independent resampling’s of the test set split. The entire training and evaluation procedure was repeated to ensure robustness to dataset partitioning. Performance metrics were averaged across these runs.
       - Shapley value scores and corresponding beeswarm plots are generated for each model for the single, common train/test split models
+      - A jupyter notebook (.ipynb) has been uploaded as well as a record of the session used to generate values/data reported in the associated paper (.html)
 
 ### Setup and usage
 
