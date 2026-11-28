@@ -27,3 +27,7 @@ The ML models used in these scripts included:
 - multi-variate linear regression (MVLR) with ridge regularization
 - Random Forest
 - TabPFN (tabular prior-data fitted network)
+
+## Additional scripts
+
+The script used to calculate dAUC (difference in area under the curve) values for enantiopair-cysteine interactions in the associated paper has been deposited.
