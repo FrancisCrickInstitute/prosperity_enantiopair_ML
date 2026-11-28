@@ -28,5 +28,5 @@ Supported categorical variables:
 ### Input data
 
 Excel file containing the evaluation data (molecular descriptors for virtual ClAc enantiopair library) used to predict enantiopair promiscuity & stereoselectivity are availble in the /data folder:
-  - input features for FRAGMENT promiscuity prediction: 'data_virtual_lib_extrapolation.xlsx'
+  - input features for ENANTIOPAIR promiscuity & stereoselectivity prediction: 'data_virtual_lib_extrapolation.xlsx'
 
