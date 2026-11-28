@@ -6,13 +6,16 @@ _Description of ML models contained in this folder_:
       (ii) MVLR with ridge regularization
       (iii) random forest
       (iv) tabular prior-data fitted network (TabPFN).
-  - 1) fragment_prom_modelling
-      - Prediction of ClAc fragment promiscuity for combined data from 1st and 2nd generation libraries across multiple concentrations.
-      - Notebook contains modelling performed using either
-          (i) a single, common train/test split, or
-          (ii) 25 independent resampling’s of the test set split. The entire training and evaluation procedure was repeated to ensure robustness to dataset partitioning. Performance metrics were averaged across these runs.
-      - Shapley value scores and corresponding beeswarm plots are generated for each model for the single, common train/test split models
+  - 1) enantiopair_simplified_modelling:
+      - Prediction of enantiopair (i) promiscuity & (ii) stereoselectivity trained on entire dataset to generate models for prospective predicition for two input data combinations:
+          (i) 1st generation library data alone - _initial model_
+          (ii) combined 1st and 2nd generation data - _combined model_
       - A jupyter notebook (.ipynb) has been uploaded as well as a record of the session used to generate values/data reported in the associated paper (.html)
+  - 2) enantiopair_simplified_multisplits:
+     - To ensure robustness to dataset partitioning, the entire training and evaluation procedure was repeated across 25 independent resampling’s of the test set. Performance metrics were averaged across these runs. This was done for the following input data combinations modelled in notebook 1) 
+          (i) 1st generation library data alone - _initial model_
+          (iii) combined 1st and 2nd generation data - _combined model_
+     - A jupyter notebook (.ipynb) has been uploaded as well as a record of the session used to generate values/data reported in the associated paper (.html)
 
 ### Setup and usage
 
