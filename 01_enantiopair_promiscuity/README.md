@@ -19,7 +19,7 @@ _Description of ML models contained in this folder_:
           (i) 1st generation library data alone - _initial model_
           (ii) 2nd generation library data alone
           (iii) combined 1st and 2nd generation data - _combined model_
-       - A jupyter notebook (.ipynb) has been uploaded as well as a record of the session used to generate values/data reported in the associated paper (.html)
+     - A jupyter notebook (.ipynb) has been uploaded as well as a record of the session used to generate values/data reported in the associated paper (.html)
 
 ### Setup and usage
 
